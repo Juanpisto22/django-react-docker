@@ -1,0 +1,8 @@
+__py__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.vscode-server/
+*.sqlite3
+*.log
+.env

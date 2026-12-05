@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+db_data/
+*.sqlite3
+/frontend/build/
+/frontend/certs/
+/nginx/certs/
+/Tesis V8.zip

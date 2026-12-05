@@ -1,0 +1,8 @@
+Django
+mysqlclient
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+channels[daphne]
+django-extensions
+vosk

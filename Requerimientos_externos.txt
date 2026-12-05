@@ -1,0 +1,16 @@
+este programa usa Avahi para la gestion dinamica de ip por nombre
+
+---------------Para instalar en linux usar------------------------
+
+
+sudo apt update
+sudo apt install avahi-daemon
+sudo systemctl enable avahi-daemon
+sudo systemctl start avahi-daemon
+
+---Se puede comprovar usando----
+
+systemctl status avahi-daemon
+
+----Deveria aparecer corriendo-------
+
